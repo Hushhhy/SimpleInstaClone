@@ -11,7 +11,6 @@ Solo project from the [Scrimba Fullstack Developer Path](https://scrimba.com/ful
 - View posts in a clean, social feed layout
 - Display profile pictures, usernames and locations
 - Show post images and engagement information
-- Responsive layout for desktop and mobile
 
 ## 🛠️ Built with
 
