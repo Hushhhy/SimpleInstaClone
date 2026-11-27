@@ -16,7 +16,6 @@ Solo project from the [Scrimba Fullstack Developer Path](https://scrimba.com/ful
 
 - HTML5
 - CSS3
-- Vanilla JavaScript
 
 ## 🧠 What I practiced
 
